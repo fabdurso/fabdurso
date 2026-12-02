@@ -70,24 +70,32 @@ The full list, including the ideas I abandoned halfway and the ones I never star
 
 ### 💼 Experience
 
-- **Contract Lead Software Developer @ [Ruralis](https://ruralis.com)**
-  I built the entire technical infrastructure of a proptech company for short-term rentals
-  in Italy and the US, from scratch and on my own: core architecture, property-owner
-  mobile app, internal CRM, guest portal, check-in platform, automations and AI features.
-  Serverless on AWS, Lambda and DynamoDB, with CloudWatch for monitoring and alerting.
-  One company, one developer, one year.
+- **Mentor @ [Nana Bianca](https://nanabianca.it)** · since 2026
+  Technical mentor in the pool of Nana Bianca, the startup studio in Florence: I support
+  the startups of its acceleration programmes on product, architecture, integrations and
+  AI automation.
+
+- **Mentor @ [Startup Geeks](https://www.startupgeeks.it)** · since 2026
+  I mentor startups from the Startup Geeks incubation programme on their first product
+  and their first technical choices.
+
+- **Lead Software Developer @ [Ruralis](https://ruralis.com)** · 2025–2026, contract
+  When I joined there was little more than a draft of the app. I built the foundations of
+  the platform: the property-owner mobile app on both stores, the serverless backend on
+  AWS (Lambda, DynamoDB, CloudWatch for monitoring and alerting), the internal ops tool
+  and the guest portal.
 
 - **QA Lead → Product Manager @ [Crisalix](https://crisalix.com)**
-  Eleven years on a global 3D and VR platform used by aesthetic surgeons, growing from QA
-  tester to QA lead to product manager. Medical software, where a bug has real
+  Almost eleven years on a global 3D and VR platform used by aesthetic surgeons, growing
+  from QA tester to QA lead to product manager. Medical software, where a bug has real
   consequences.
 
 ---
 
 ### 🌍 How I work
 
-I work remotely and I have for years. I've lived in Indonesia and Spain, visited more than
-twenty countries, and built production software from all of them.
+I work remotely and I have for years. I've lived in 8 countries, Indonesia and Spain
+among them, visited 30, and built production software from all of them.
 
 That's a differentiator and a fair question at the same time, so here are the answers up
 front: everything I build is **yours from day one**, repository, credentials and access
